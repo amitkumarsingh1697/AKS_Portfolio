@@ -1,0 +1,21 @@
+{
+  "name": "amit-kumar-singh-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "3D motion-layered engineering portfolio (Three.js + GSAP + Vite)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "gsap": "^3.12.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
