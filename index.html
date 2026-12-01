@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Amit Kumar Singh — Senior Java Full Stack Engineer · AI & Agentic Systems</title>
+  <meta name="description" content="Portfolio of Amit Kumar Singh: Senior Java full-stack engineer building enterprise systems and LLM-powered software with engineering guardrails." />
+  <meta name="theme-color" content="#07131f" />
+  <meta property="og:title" content="Amit Kumar Singh — Engineering Portfolio" />
+  <meta property="og:description" content="Senior Java Full Stack Engineer · AI & Agentic Software Development · Cloud & System Design" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307131f'/%3E%3Cpath d='M6 24 L16 6 L26 24 Z' fill='none' stroke='%235ec8ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='18' r='2.5' fill='%23ffb547'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!--
+    HOW TO EDIT CONTENT
+    All text lives in this file. Anything you still need to supply is wrapped in
+    <mark class="ph">[PLACEHOLDER: ...]</mark>. Search this file for "PLACEHOLDER" to find them all.
+  -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 3D layer: decorative only, hidden from assistive tech -->
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="blueprint-fallback" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Boot sequence (skipped for reduced motion and repeat visits) -->
+  <div id="boot" class="boot" aria-hidden="true">
+    <div class="boot__inner">
+      <pre class="boot__log" id="bootLog"></pre>
+      <p class="boot__hint">Press any key to skip</p>
+    </div>
+  </div>
+
+  <header class="hud-top">
+    <a class="brand" href="#about" aria-label="Amit Kumar Singh, back to top">
+      <span class="brand__mark" aria-hidden="true">◭</span>
+      <span class="brand__name">AKS<span class="brand__dim">/sys</span></span>
+    </a>
+    <nav class="bus" aria-label="Sections">
+      <ol>
+        <li><a href="#about" data-idx="0"><span class="bus__id">00</span>About</a></li>
+        <li><a href="#experience" data-idx="1"><span class="bus__id">01</span>Experience</a></li>
+        <li><a href="#projects" data-idx="2"><span class="bus__id">02</span>Projects</a></li>
+        <li><a href="#resume" data-idx="3"><span class="bus__id">03</span>Resume</a></li>
+        <li><a href="#cover-letter" data-idx="4"><span class="bus__id">04</span>Cover Letter</a></li>
+        <li><a href="#github" data-idx="5"><span class="bus__id">05</span>GitHub</a></li>
+        <li><a href="#linkedin" data-idx="6"><span class="bus__id">06</span>LinkedIn</a></li>
+      </ol>
+    </nav>
+    <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false">
+      <span class="motion-toggle__dot" aria-hidden="true"></span><span class="motion-toggle__label">Motion: on</span>
+    </button>
+  </header>
+
+  <!-- Instrument readouts (decorative, live-updated) -->
+  <aside class="hud-side" aria-hidden="true">
+    <div class="gauge">
+      <span class="gauge__label">MODULE</span>
+      <span class="gauge__value" id="hudModule">00</span>
+    </div>
+    <div class="gauge">
+      <span class="gauge__label">TRAVERSAL</span>
+      <span class="gauge__value" id="hudProgress">000%</span>
+      <span class="gauge__bar"><span id="hudBar"></span></span>
+    </div>
+    <div class="gauge">
+      <span class="gauge__label">CAM XYZ</span>
+      <span class="gauge__value gauge__value--sm" id="hudCam">0.0 0.0 0.0</span>
+    </div>
+    <div class="gauge">
+      <span class="gauge__label">FRAME</span>
+      <span class="gauge__value gauge__value--sm" id="hudFps">-- fps</span>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- 00 ABOUT ======================================================= -->
+    <section id="about" class="module" data-idx="0" aria-labelledby="about-title">
+      <div class="panel panel--hero">
+        <div class="panel__strip"><span>MODULE 00 // ABOUT</span><span class="status">STATUS: ONLINE</span></div>
+        <p class="eyebrow mono">&gt; whoami</p>
+        <h1 id="about-title" class="hero-title">
+          <span class="hero-title__line">Amit Kumar Singh</span>
+          <span class="hero-title__role" id="typeRole">Senior Java Full Stack Engineer</span>
+        </h1>
+        <p class="lede">
+          I build enterprise systems where mistakes are expensive, and I bring AI into how teams ship,
+          with guardrails. 7+ years across investment banking, construction hardware and Google Cloud
+          data platforms. I lead a team of 10+ engineers, testers and a business analyst today.
+        </p>
+        <dl class="spec-grid">
+          <div><dt>Core stack</dt><dd>Java 17/21 · Spring Boot · Microservices · React</dd></div>
+          <div><dt>Cloud</dt><dd>Google Cloud (Data Fusion, DTS, BigQuery) · AWS</dd></div>
+          <div><dt>AI engineering</dt><dd>LLM integration · model fallback · grounded RAG</dd></div>
+          <div><dt>Based in</dt><dd>Noida, India · open to remote &amp; relocation</dd></div>
+        </dl>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="#projects">Inspect projects <span aria-hidden="true">→</span></a>
+          <a class="btn" href="docs/resume.pdf" download>Download resume</a>
+          <a class="btn btn--ghost" href="mailto:amitkumarsingh1697@gmail.com">amitkumarsingh1697@gmail.com</a>
+        </div>
+        <p class="kbd-hint mono" aria-hidden="true">Navigate: scroll · <kbd>0</kbd>–<kbd>6</kbd> jump · <kbd>J</kbd>/<kbd>K</kbd> next/prev</p>
+      </div>
+    </section>
+
+    <!-- 01 EXPERIENCE ================================================= -->
+    <section id="experience" class="module" data-idx="1" aria-labelledby="exp-title">
+      <div class="panel">
+        <div class="panel__strip"><span>MODULE 01 // EXPERIENCE</span><span class="status">LAYERS: 4</span></div>
+        <h2 id="exp-title" class="section-title">Experience <span class="dim">— stacked layers, newest on top</span></h2>
+        <ol class="stack">
+          <li class="layer">
+            <div class="layer__head">
+              <span class="layer__tag mono">L4</span>
+              <h3>CLOUDSUFI <span class="dim">· Client: Google</span></h3>
+              <span class="layer__date mono">Oct 2024 — Present</span>
+            </div>
+            <p class="layer__role">Senior Software Engineer · Noida</p>
+            <ul>
+              <li>Java 17 connectors for Google Cloud Data Transfer Service (Stripe, MySQL) and Data Fusion plugins (Wrangler, FTP, HTTP), with OAuth 2.0 across source, sink and streaming pipelines.</li>
+              <li>Built an AI code-review agent (Java/Spring Boot + LLM) that posts structured findings on every PR: adopted team-wide, <strong>60–70% faster review turnaround</strong>.</li>
+              <li>Lead 10+ developers, testers and a BA: architecture, sprint planning, code and performance reviews; interviewed 100+ candidates, hired 15–20.</li>
+            </ul>
+          </li>
+          <li class="layer">
+            <div class="layer__head">
+              <span class="layer__tag mono">L3</span>
+              <h3>Nagarro <span class="dim">· Client: ASSA ABLOY Americas</span></h3>
+              <span class="layer__date mono">Sep 2021 — Oct 2024</span>
+            </div>
+            <p class="layer__role">Associate Technical Lead · Senior Software Engineer · Gurgaon (Remote)</p>
+            <ul>
+              <li>Cut time to build reports and final bid reports by <strong>68%</strong> in the TITAN proposal-bidding tool; improved key reporting accuracy by 4%.</li>
+              <li>Engineered an ordering system with hardware and material reporting (Java, Spring Boot, Hibernate, MySQL, GWT, AWS).</li>
+              <li>Mentored junior developers, raising team delivery speed by ~30%.</li>
+            </ul>
+          </li>
+          <li class="layer">
+            <div class="layer__head">
+              <span class="layer__tag mono">L2</span>
+              <h3>Capgemini <span class="dim">· Client: Morgan Stanley</span></h3>
+              <span class="layer__date mono">Dec 2019 — Sep 2021</span>
+            </div>
+            <p class="layer__role">Senior Software Engineer · Software Engineer · Mumbai / Pune</p>
+            <ul>
+              <li>Services for deal creation and order placement on equity syndication, IPO and block-trade platforms.</li>
+              <li>Reusable components adopted across projects, cutting development effort by <strong>50%</strong>.</li>
+            </ul>
+          </li>
+          <li class="layer">
+            <div class="layer__head">
+              <span class="layer__tag mono">L1</span>
+              <h3>P8Sense Technology</h3>
+              <span class="layer__date mono">Mar 2019 — Nov 2019</span>
+            </div>
+            <p class="layer__role">Software Engineer · Noida</p>
+            <ul>
+              <li>AI- and IoT-based room security product; raised main-product test coverage from 5% to 25%.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02 PROJECTS =================================================== -->
+    <section id="projects" class="module" data-idx="2" aria-labelledby="proj-title">
+      <div class="panel panel--wide">
+        <div class="panel__strip"><span>MODULE 02 // PROJECTS</span><span class="status">UNITS: 5</span></div>
+        <h2 id="proj-title" class="section-title">Personal engineering projects</h2>
+        <p class="section-note">Self-initiated products, architected and shipped end to end, with Claude Code as my AI pair programmer.</p>
+        <div class="cards">
+          <article class="card" data-tilt>
+            <header class="card__head"><span class="card__id mono">P-01</span><span class="chip">Runs end to end locally</span></header>
+            <h3>BeatMind AI</h3>
+            <p class="card__pitch">AI music studio for original Hindi, Hinglish &amp; English songs.</p>
+            <p class="card__stack mono">Java 21 · Spring Boot 4 · Spring Modulith · PostgreSQL · Python · Next.js 16</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <ul>
+                <li>Model-agnostic engine: API never calls models directly; workers render on ACE-Step 1.5 and fail over to Google Lyria under a daily spend cap.</li>
+                <li>Crash-safe PostgreSQL job queue (SKIP LOCKED, leases, back-off, dead-letter).</li>
+                <li>Guardrails: injection-hardened LLM lyric writer, cross-script moderation, audio fingerprinting.</li>
+                <li>C2PA provenance, Razorpay + Paddle billing; 345 tests at 91% API line coverage.</li>
+              </ul>
+            </details>
+            <a class="card__link" href="https://github.com/amitkumarsingh1697"><mark class="ph">[PLACEHOLDER: BeatMind repo URL]</mark></a>
+          </article>
+
+          <article class="card" data-tilt>
+            <header class="card__head"><span class="card__id mono">P-02</span><span class="chip">Local app + Claude Code skill</span></header>
+            <h3>CodeAtlas &amp; ArchLens</h3>
+            <p class="card__pitch">Ask any codebase; get answers cited to file and line.</p>
+            <p class="card__stack mono">TypeScript · Node 22 · React 19 · SQLite FTS5 · tree-sitter · Three.js</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <ul>
+                <li>Indexes ~75 languages into a code graph with observed / inferred / unknown labels; Spring, JPA, JAX-RS, NestJS aware.</li>
+                <li>Grounded AI answers: code-graph retrieval, schema-validated output, citation checks, no-model fallback.</li>
+                <li>AI patches in isolated git worktrees with SHA-256-bound approval; 784 tests.</li>
+              </ul>
+            </details>
+            <a class="card__link" href="https://github.com/amitkumarsingh1697"><mark class="ph">[PLACEHOLDER: CodeAtlas repo URL]</mark></a>
+          </article>
+
+          <article class="card" data-tilt>
+            <header class="card__head"><span class="card__id mono">P-03</span><span class="chip chip--live">Live demo</span></header>
+            <h3>Brew Haven</h3>
+            <p class="card__pitch">Multi-tenant QR-to-kitchen ordering SaaS for cafés.</p>
+            <p class="card__stack mono">TypeScript · Fastify 5 · PostgreSQL · Drizzle · React 19 · SSE · PWA</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <ul>
+                <li>Payments that survive retries and races: idempotent orders, HMAC-verified webhooks, row locks, auto-refunds.</li>
+                <li>Offline POS replay; live boards load-tested at ~41 orders/s (p95 522 ms).</li>
+                <li>212 automated tests in CI; GST invoicing in integer paise.</li>
+              </ul>
+            </details>
+            <a class="card__link" href="https://brew-haven-order.onrender.com/400-coffee/tower-a" rel="noopener">Open live demo ↗</a>
+          </article>
+
+          <article class="card" data-tilt>
+            <header class="card__head"><span class="card__id mono">P-04</span><span class="chip">Public on GitHub</span></header>
+            <h3>Prompt Forge</h3>
+            <p class="card__pitch">One-line idea or Figma frame to a precise AI build spec.</p>
+            <p class="card__stack mono">Java gateway · Chrome Extension (MV3) · Figma Plugin API · Supabase</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <ul>
+                <li>Java gateway routing to Claude, Gemini and OpenAI-compatible models with failover, JWT auth and telemetry.</li>
+                <li>Chrome and Figma plugins capture design tokens and layout for coding agents.</li>
+              </ul>
+            </details>
+            <a class="card__link" href="https://github.com/amitkumarsingh1697/promptForge" rel="noopener">View repository ↗</a>
+          </article>
+
+          <article class="card" data-tilt>
+            <header class="card__head"><span class="card__id mono">P-05</span><span class="chip">Self-hosted</span></header>
+            <h3>ClipForge</h3>
+            <p class="card__pitch">Long videos and live streams to publish-ready Shorts and Reels.</p>
+            <p class="card__stack mono">Python · FastAPI · Celery · Redis · ffmpeg · faster-whisper · OpenCV</p>
+            <details>
+              <summary>Spec sheet</summary>
+              <ul>
+                <li>Clips live streams without recording them: rolling buffer + chat-spike detection.</li>
+                <li>Face-aware crops, Whisper captions, LLM titles with fallback, approval-gated publishing.</li>
+              </ul>
+            </details>
+            <a class="card__link" href="https://github.com/amitkumarsingh1697"><mark class="ph">[PLACEHOLDER: ClipForge repo URL]</mark></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 RESUME ===================================================== -->
+    <section id="resume" class="module" data-idx="3" aria-labelledby="resume-title">
+      <div class="panel">
+        <div class="panel__strip"><span>MODULE 03 // RESUME</span><span class="status">REV: 2026.11</span></div>
+        <h2 id="resume-title" class="section-title">Resume</h2>
+        <div class="doc-sheet">
+          <div class="doc-sheet__frame">
+            <span class="dim-line dim-line--top mono" aria-hidden="true">← 8.5 in →</span>
+            <object class="doc-sheet__embed" data="docs/resume.pdf#view=FitH" type="application/pdf" aria-label="Resume preview">
+              <p class="doc-sheet__fallback">Your browser can't preview PDFs here. <a href="docs/resume.pdf">Open the resume</a>.</p>
+            </object>
+          </div>
+          <div class="doc-sheet__meta">
+            <dl class="spec-list">
+              <div><dt>Format</dt><dd>2 pages · ATS-friendly single column</dd></div>
+              <div><dt>Focus</dt><dd>Java full stack · AI &amp; agentic · cloud</dd></div>
+              <div><dt>Updated</dt><dd>November 2026</dd></div>
+            </dl>
+            <div class="cta-col">
+              <a class="btn btn--primary" href="docs/resume.pdf" download>Download PDF</a>
+              <a class="btn" href="docs/resume.docx" download>Download DOCX</a>
+              <a class="btn btn--ghost" href="docs/resume.pdf" target="_blank" rel="noopener">Open in new tab ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 COVER LETTER =============================================== -->
+    <section id="cover-letter" class="module" data-idx="4" aria-labelledby="cl-title">
+      <div class="panel">
+        <div class="panel__strip"><span>MODULE 04 // COVER LETTER</span><span class="status">SEALED</span></div>
+        <h2 id="cl-title" class="section-title">Cover letter</h2>
+        <blockquote class="pull">
+          <p>Teams are being asked to ship faster with AI without lowering the bar. <span class="accent">That is the problem I like to solve.</span></p>
+        </blockquote>
+        <ol class="ninety">
+          <li><span class="mono">01</span><strong>Listen</strong><span>Meet every engineer, map where delivery slows down, read the incident history.</span></li>
+          <li><span class="mono">02</span><strong>Fix one thing</strong><span>Pick the costliest bottleneck and ship a measurable improvement.</span></li>
+          <li><span class="mono">03</span><strong>Make it stick</strong><span>Set review, testing and AI-tooling standards the team owns.</span></li>
+        </ol>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="docs/cover-letter.pdf" download>Download cover letter</a>
+          <a class="btn btn--ghost" href="docs/cover-letter.pdf" target="_blank" rel="noopener">Read full letter ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 GITHUB ===================================================== -->
+    <section id="github" class="module" data-idx="5" aria-labelledby="gh-title">
+      <div class="panel panel--mid">
+        <div class="panel__strip"><span>MODULE 05 // GITHUB</span><span class="status">BRANCH: main</span></div>
+        <h2 id="gh-title" class="section-title">GitHub</h2>
+        <div class="terminal" role="group" aria-label="Repository index">
+          <div class="terminal__bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">~/amitkumarsingh1697 — zsh</span></div>
+          <pre class="terminal__body mono"><span class="t-prompt">$</span> git log --oneline --graph projects
+<span class="t-graph">*</span> <span class="t-hash">p-04</span> promptForge    <span class="t-ok">public</span>   Java LLM gateway + Chrome/Figma plugins
+<span class="t-graph">*</span> <span class="t-hash">p-03</span> brew-haven     <mark class="ph">[PLACEHOLDER: public/private]</mark>  multi-tenant café SaaS
+<span class="t-graph">*</span> <span class="t-hash">p-02</span> codeatlas      <mark class="ph">[PLACEHOLDER: public/private]</mark>  code intelligence + ArchLens
+<span class="t-graph">*</span> <span class="t-hash">p-01</span> beatmind_ai    <mark class="ph">[PLACEHOLDER: public/private]</mark>  AI music platform
+<span class="t-graph">*</span> <span class="t-hash">p-05</span> ClipForge      <mark class="ph">[PLACEHOLDER: public/private]</mark>  video clipping pipeline
+<span class="t-prompt">$</span> <span class="t-cursor" aria-hidden="true">▋</span></pre>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="https://github.com/amitkumarsingh1697" rel="noopener">github.com/amitkumarsingh1697 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 LINKEDIN =================================================== -->
+    <section id="linkedin" class="module" data-idx="6" aria-labelledby="li-title">
+      <div class="panel">
+        <div class="panel__strip"><span>MODULE 06 // LINKEDIN</span><span class="status">NETWORK: OPEN</span></div>
+        <h2 id="li-title" class="section-title">LinkedIn &amp; contact</h2>
+        <p class="lede">Open to Tech Lead, Engineering Manager and Senior Java / AI engineering roles: India, remote and abroad.</p>
+        <dl class="spec-list spec-list--wide">
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/amit-kumar-singh-6b302912a" rel="noopener">linkedin.com/in/amit-kumar-singh-6b302912a ↗</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:amitkumarsingh1697@gmail.com">amitkumarsingh1697@gmail.com</a></dd></div>
+          <div><dt>Location</dt><dd>Noida, India (IST, UTC+5:30)</dd></div>
+          <div><dt>Response</dt><dd><mark class="ph">[PLACEHOLDER: e.g. "Usually within 24 hours"]</mark></dd></div>
+        </dl>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="https://www.linkedin.com/in/amit-kumar-singh-6b302912a" rel="noopener">Connect on LinkedIn ↗</a>
+          <a class="btn" href="mailto:amitkumarsingh1697@gmail.com?subject=Opportunity%20for%20Amit">Send an email</a>
+        </div>
+      </div>
+      <footer class="site-foot mono">
+        <span>© <span id="year">2026</span> Amit Kumar Singh</span>
+        <span>Built with Three.js · GSAP · Vite</span>
+      </footer>
+    </section>
+  </main>
+
+  <noscript>
+    <style>.boot{display:none}</style>
+  </noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
